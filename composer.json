@@ -1,0 +1,38 @@
+{
+    "name": "informaticadoslago/censo-vias",
+    "description": "Importa el callejero del Censo Electoral del INE (fichero VIAS de ancho fijo + TiposVia.csv) a las tablas de vías y tipos de vía de una aplicación Laravel, mediante upsert por clave natural (no duplica ni cambia ids existentes).",
+    "type": "library",
+    "version": "0.0.1",
+    "license": "MIT",
+    "keywords": ["laravel", "censo", "ine", "vias", "callejero", "tipos-via"],
+    "authors": [
+        {
+            "name": "Alberto Lago Rodríguez",
+            "homepage": "https://github.com/informaticadoslago"
+        }
+    ],
+    "require": {
+        "php": "^8.3",
+        "ext-mbstring": "*",
+        "illuminate/console": "^10.0|^11.0|^12.0|^13.0",
+        "illuminate/support": "^10.0|^11.0|^12.0|^13.0",
+        "illuminate/database": "^10.0|^11.0|^12.0|^13.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "InformaticadosLago\\CensoVias\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "InformaticadosLago\\CensoVias\\CensoViasServiceProvider"
+            ]
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}

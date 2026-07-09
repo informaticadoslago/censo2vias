@@ -1,0 +1,7 @@
+/vendor/
+composer.lock
+.DS_Store
+.idea/
+
+# Datos del censo: no se versionan (son grandes y cambian cada mes).
+/censofiles/
